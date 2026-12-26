@@ -26,10 +26,8 @@
 │   ├── hinh_4_4_kiem_tra_loi.png
 │   ├── hinh_5_1_so_sanh_kich_ban.png
 │   └── hinh_5_2_lo_trinh_3_giai_doan.png
-├── docs/
-│   └── tyag011.pdf         # Bài báo gốc của Hilger (2026)
-└── slides/
-    └── 1150070049_NguyenHoangTuan_11TTMT_BCCK_DoAn.pptx  # Slide báo cáo cuối kỳ
+└── docs/
+    └── tyag011.pdf         # Bài báo gốc của Hilger (2026)
 ```
 
 ---
