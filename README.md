@@ -16,14 +16,16 @@
 ├── Ma_Nguon_Du_An/
 │   ├── dss_cli.py          # Chương trình Python tính trọng số AHP, kiểm định CR và xếp hạng 8 ô
 │   └── du_lieu.json        # Dữ liệu kịch bản doanh nghiệp mẫu (4 tiêu chí, 2 ma trận AHP, 8 ô)
-├── Hinh_Anh/               # Toàn bộ 7 hình ảnh, sơ đồ và biểu đồ đối chiếu với báo cáo Word
+├── Hinh_Anh/               # Toàn bộ 9 hình ảnh, sơ đồ và biểu đồ đối chiếu với báo cáo Word
 │   ├── hinh_3_1_mo_hinh_khoi.png
 │   ├── hinh_3_2_quy_trinh.png
 │   ├── hinh_3_3_cay_phan_cap_ahp.png
 │   ├── hinh_4_1_bieu_do_so_sanh.png
 │   ├── hinh_4_2_ket_qua_xep_hang.png
 │   ├── hinh_4_3_phan_ra_dong_gop.png
-│   └── hinh_4_4_kiem_tra_loi.png
+│   ├── hinh_4_4_kiem_tra_loi.png
+│   ├── hinh_5_1_so_sanh_kich_ban.png
+│   └── hinh_5_2_lo_trinh_3_giai_doan.png
 ├── docs/
 │   └── tyag011.pdf         # Bài báo gốc của Hilger (2026)
 └── slides/
