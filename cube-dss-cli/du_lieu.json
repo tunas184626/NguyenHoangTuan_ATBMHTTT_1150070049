@@ -1,0 +1,78 @@
+{
+  "tieu_chi": [
+    {"ma": "C1", "ten": "Ảnh hưởng hoạt động cốt lõi"},
+    {"ma": "C2", "ten": "Mức độ thiếu hụt hiện tại"},
+    {"ma": "C3", "ten": "Nguy cơ lan truyền sự cố"},
+    {"ma": "C4", "ten": "Tính khả thi triển khai"}
+  ],
+  "ma_tran_ahp": [
+    [1,      2,      3,     4],
+    [0.5,    1,      2,     3],
+    [0.3333, 0.5,    1,     2],
+    [0.25,   0.3333, 0.5,   1]
+  ],
+  "ma_tran_ahp_loi": [
+    [1,      9,      0.2,   3],
+    [0.1111, 1,      9,     2],
+    [5,      0.1111, 1,     4],
+    [0.3333, 0.5,    0.25,  1]
+  ],
+  "giao_diem": [
+    {
+      "ma": "Ô1",
+      "ten": "Chuẩn bị – Hệ sinh thái – Kỹ thuật",
+      "mo_ta": "Kiểm soát phần mềm và thành phần từ bên thứ ba",
+      "diem": [5, 5, 5, 2],
+      "goi_y": "Lập danh mục và kiểm tra các phần mềm dùng từ bên ngoài trước khi đưa vào vận hành."
+    },
+    {
+      "ma": "Ô2",
+      "ten": "Chuẩn bị – Hệ thống – Con người",
+      "mo_ta": "Đào tạo và diễn tập xử lý sự cố cho nhân sự",
+      "diem": [4, 4, 3, 5],
+      "goi_y": "Tổ chức diễn tập ứng phó sự cố định kỳ cho đội kỹ thuật và vận hành."
+    },
+    {
+      "ma": "Ô3",
+      "ten": "Chống chịu – Hệ thống – Kỹ thuật",
+      "mo_ta": "Phân tách vùng mạng để hạn chế sự cố lan rộng",
+      "diem": [5, 4, 5, 2],
+      "goi_y": "Tách riêng khu vực dữ liệu quan trọng và hạn chế kết nối chéo không cần thiết."
+    },
+    {
+      "ma": "Ô4",
+      "ten": "Chống chịu – Thành phần – Kỹ thuật",
+      "mo_ta": "Xác thực nhiều lớp và cập nhật vá lỗi kịp thời",
+      "diem": [4, 2, 3, 5],
+      "goi_y": "Áp dụng xác thực hai bước cho toàn bộ tài khoản và cập nhật bản vá định kỳ."
+    },
+    {
+      "ma": "Ô5",
+      "ten": "Phục hồi – Hệ thống – Kỹ thuật",
+      "mo_ta": "Dự phòng và kiểm tra khôi phục từ bản sao lưu",
+      "diem": [5, 4, 4, 4],
+      "goi_y": "Diễn tập khôi phục dữ liệu định kỳ để chắc chắn bản sao lưu hoạt động tốt."
+    },
+    {
+      "ma": "Ô6",
+      "ten": "Phục hồi – Tổ chức – Con người",
+      "mo_ta": "Phối hợp giữa các phòng ban khi khôi phục dịch vụ",
+      "diem": [3, 3, 3, 3],
+      "goi_y": "Phân công rõ người phụ trách và quy trình liên lạc giữa các bộ phận."
+    },
+    {
+      "ma": "Ô7",
+      "ten": "Thích nghi – Tổ chức – Con người",
+      "mo_ta": "Rút kinh nghiệm và cập nhật quy trình sau sự cố",
+      "diem": [4, 5, 3, 4],
+      "goi_y": "Họp đánh giá sau mỗi sự cố và cập nhật lại hướng dẫn công việc."
+    },
+    {
+      "ma": "Ô8",
+      "ten": "Thích nghi – Hệ sinh thái – Đối tác",
+      "mo_ta": "Rà soát hợp đồng và phương án dự phòng nhà cung cấp",
+      "diem": [4, 5, 5, 1],
+      "goi_y": "Bổ sung cam kết thông báo sự cố và phương án thay thế nhà cung cấp dịch vụ."
+    }
+  ]
+}
